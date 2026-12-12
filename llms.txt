@@ -1,0 +1,33 @@
+# Aprendizaje profundo
+
+> Cómo aprende una red neuronal, de la neurona a las redes convolucionales y recurrentes, con redes que se entrenan dentro de la página y el gradiente a la vista.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/aprendizaje-profundo/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/aprendizaje-profundo/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/aprendizaje-profundo/temario.md)
+
+## Parte 1 · Las piezas
+
+- [01. De la neurona a la red](https://aaramirez.github.io/aprendizaje-profundo/01-de-la-neurona-a-la-red.md)
+- [02. Pérdidas y salidas](https://aaramirez.github.io/aprendizaje-profundo/02-perdidas-y-salidas.md)
+- [03. Retropropagación](https://aaramirez.github.io/aprendizaje-profundo/03-retropropagacion.md)
+
+## Parte 2 · Entrenar bien
+
+- [04. Optimización](https://aaramirez.github.io/aprendizaje-profundo/04-optimizacion.md)
+- [05. Regularización](https://aaramirez.github.io/aprendizaje-profundo/05-regularizacion.md)
+
+## Parte 3 · Arquitecturas
+
+- [06. Redes convolucionales](https://aaramirez.github.io/aprendizaje-profundo/06-redes-convolucionales.md)
+- [07. Redes recurrentes](https://aaramirez.github.io/aprendizaje-profundo/07-redes-recurrentes.md)
+- [08. Autoencoders y GAN](https://aaramirez.github.io/aprendizaje-profundo/08-representaciones-y-generacion.md)
+
+## Parte 4 · En la práctica
+
+- [09. Transferencia de aprendizaje](https://aaramirez.github.io/aprendizaje-profundo/09-transferencia.md)
+- [10. PyTorch en la práctica](https://aaramirez.github.io/aprendizaje-profundo/10-pytorch.md)
